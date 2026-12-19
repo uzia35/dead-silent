@@ -4,9 +4,11 @@ A single-player horror story set in Saltmere at Michaelmas, 1386. Rook, Kit, Nel
 
 ## Production
 
-Built in Unreal Engine 5.9. The architecture, household scenes, characters, combat equipment and animations were designed for this project using Blender, Blender MCP, Python and C++. The speaking voices were designed and synthesized locally with [Qwen3-TTS VoiceDesign and Base](https://github.com/QwenLM/Qwen3-TTS). The recorded lines play offline. Original music, effects and voices were mixed with the field recordings credited below. Resonance Audio spatializes the world and voices in Unreal. Additional steel recordings by [StarNinjas, 20 Sword Sound Effects](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) under CC0.
+Built in Unreal Engine 5.9. The architecture, household scenes, characters, combat equipment and animations were designed for this project using Blender, Blender MCP, Python and C++. The eight speaking voices were designed and synthesized locally with [Qwen3-TTS VoiceDesign and Base](https://github.com/QwenLM/Qwen3-TTS). The recorded lines play offline. Original music, effects and voices were mixed with the field recordings credited below. Resonance Audio spatializes the world and voices in Unreal. Additional steel recordings by [StarNinjas, 20 Sword Sound Effects](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) under CC0.
 
 ## Art and type
+
+- Epic Games’ [MetaHuman Animator](https://dev.epicgames.com/documentation/metahuman/audio-driven-animation?lang=en-US) generated facial performance curves from the dialogue. The villagers also use motion retargeted from MetaHuman Creator Core Data for reactions, weight shifts and walking. Speech and movement play locally on the Saltmere characters.
 
 - Locomotion uses selected curves retargeted from the [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) by Quaternius, converted by KinemIQ. The source pack is [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
@@ -188,6 +190,8 @@ The three loaves use photogrammetry by ambientCG, released under [CC0 1.0](https
 - [Calm Sea and Footsteps on pebbles.MP3](https://freesound.org/people/Thoughtrecords/sounds/584992/) by Thoughtrecords under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - [Large Splash](https://freesound.org/people/roboroo/sounds/436792/) by roboroo under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - [Waterfall sound.](https://freesound.org/people/Tom_Kaszuba/sounds/660255/) by Tom_Kaszuba under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+- [Wooden Gear inside of old Watermill](https://freesound.org/people/tombinambur/sounds/347628/) by tombinambur under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
 
 ## Real thunder at Saltmere
 
