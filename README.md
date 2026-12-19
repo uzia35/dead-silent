@@ -29,6 +29,8 @@ Windows may show **Unknown publisher** because this independent playtest has no 
 
 Open your existing **Dead Silent** shortcut while online and choose **Install and play**. You can also choose **Play current version** and update later. The installed game works offline.
 
+**Upgrading from 0.3.2 or 0.4.1?** If you don’t see an update prompt, close the game and run the [latest installer](https://github.com/uzia35/dead-silent/releases/latest/download/DeadSilent-Setup.exe) once. Version 0.4.2 fixes Windows downloads. Keep your existing installation so setup can reuse game files and preserve your checkpoint.
+
 - **Continue** keeps your checkpoint. If you finished the castle in 0.3.2, the story now carries on through the postern and down to the sea.
 - **New story** begins at the workbench with Kit. Starting over replaces your current checkpoint.
 
