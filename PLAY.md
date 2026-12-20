@@ -32,6 +32,26 @@ Talk to Tamsin at the landing. You can ask again at either salt shed before you 
 
 **Returning at the salt sheds?** If you missed the evidence in the castle, head back past the ferry to the cart on the postern road. Face the shroud and press **E** to test the stitching. Check **J** for Rook’s next lead.
 
+## The Reach and the Linen House
+
+You take the tiller as Matthias, the bridge watchman. Press **W** to set off, **S** to brake and **A** or **D** to steer. Press **R** to look ahead. Pass between the paired lights and turn the bow into breaking waves. Listen to the people in the boat.
+
+<details><summary>Hints for the wreck and the island</summary>
+
+Wait for Edith to explain what’s at stake. Bring the ferry alongside Simon or the iron chest, check your aim and press **E** to throw the line. You only get one throw. Sail between the fires at Saint Anne’s and make fast at the pier.
+
+If you have Simon’s key, try the centre gate. Otherwise, take the wash yard on the right. Press **Q** for a salt ward. Look under the awning on the left for the keeper’s book. Turn the page, then free the wheel on the right. Lower the red shutter and watch the far shore.
+
+</details>
+
+<details><summary>Hints for the Linen House</summary>
+
+When Edith calls from below, look under the beacon to the right of the sea wall. Bar the sea door, inspect the tally under the left window and show Edith the mark. When the water rises, get behind the sheets on the right. Cast salt with **Q**. Pull the brass pin with **E**, then hold **E** at the wheel or press once for each of the three turns. Check on Edith and Tamsin on the dry steps.
+
+At the table or hearth, the first press shows what your choice will cost. You can still walk away. Press **E** again to give your answer.
+
+</details>
+
 ## Controls
 
 | Input | Action |
@@ -58,7 +78,9 @@ Blue marks on the map show people you can question. Choose by number or click an
 
 ## Saves and comfort
 
-Updating the game keeps your local progress. The game saves at story checkpoints. **Continue** restores the last one. Choose **New story** to play the workshop opening. Starting over replaces your current checkpoint. Once you finish, **Continue** replays the final scene. **Replay from the altar** lets you change the altar decision and play through the lower parish again. It keeps your earlier village and abbey choices and replaces the coastal checkpoint.
+Open the installed **Dead Silent** shortcut while online and choose **Install and play**. The update keeps your saved progress. **Continue** restores your last story checkpoint. If your previous ending was at Saint Anne’s, you’ll return to the six red lights with your rescue choice intact. **New story** replaces your checkpoint and starts in the workshop.
+
+At the ending, **Replay the linen house** keeps your choice at the wreck. **Replay the crossing** returns you to the tiller. **Replay the altar** keeps your village and abbey choices and lets you choose again at the altar. Each replay replaces progress from that point onward.
 
 The game includes supernatural violence, confinement, illness, sudden sounds and lightning. **Reduce flashes** switches off the lightning and softens combat effects. You can adjust exposure, camera motion, subtitles, voices and ambience separately. For more headroom, set graphics quality to Medium.
 

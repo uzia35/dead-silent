@@ -19,9 +19,9 @@ Tonight you’re on the doorstep of the last house the abbey has ordered you to 
 
 1. Download **[DeadSilent-Setup.exe](https://github.com/uzia35/dead-silent/releases/latest/download/DeadSilent-Setup.exe)**. You only need that file. Anyone can play without a GitHub account.
 2. Run setup while online. It downloads and verifies the game. If the connection drops, run setup again to resume.
-3. Open **Dead Silent** from the desktop or Start menu. Choose **New story → Begin in the workshop**. Try **Pilgrim** for a gentler first run.
+3. Open **Dead Silent** from the desktop or Start menu. Choose **Continue** if you already have a save. For a first playthrough, choose **New story → Begin in the workshop**. Try **Pilgrim** for a gentler first run.
 
-Use 64-bit Windows 10 (build 19041 or newer) or Windows 11, a DirectX 12 graphics card supporting Shader Model 6, a keyboard and a mouse. Allow about **8 GB of free space** during installation. The first download totals about **2.64 GB**.
+Use 64-bit Windows 10 (build 19041 or newer) or Windows 11, a DirectX 12 graphics card supporting Shader Model 6, a keyboard and a mouse. Allow about **8 GB of free space** during installation. The first download totals about **2.92 GB**.
 
 Windows may show **Unknown publisher** because this independent playtest has no Windows code-signing certificate. Use the link on this page. You can check the installer’s SHA-256 checksum in the [latest release](https://github.com/uzia35/dead-silent/releases/latest).
 
@@ -29,9 +29,9 @@ Windows may show **Unknown publisher** because this independent playtest has no 
 
 Open your existing **Dead Silent** shortcut while online and choose **Install and play**. You can also choose **Play current version** and update later. The installed game works offline.
 
-**Upgrading from 0.3.2 or 0.4.1?** If you don’t see an update prompt, close the game and run the [latest installer](https://github.com/uzia35/dead-silent/releases/latest/download/DeadSilent-Setup.exe) once. Version 0.4.2 fixes Windows downloads. Keep your existing installation so setup can reuse game files and preserve your checkpoint.
+If an older launcher skips the update prompt, close the game and run the [latest installer](https://github.com/uzia35/dead-silent/releases/latest/download/DeadSilent-Setup.exe) once. Keep your existing installation so setup can reuse game files and preserve your checkpoint.
 
-- **Continue** keeps your checkpoint. If you finished the castle in 0.3.2, the story now carries on through the postern and down to the sea.
+- **Continue** keeps your checkpoint. If you finished at the castle, take the postern road down to the sea. If you reached the old ending at the ferry, return to the landing to take the tiller.
 - **New story** begins at the workbench with Kit. Starting over replaces your current checkpoint.
 
 <p align="center">
@@ -39,8 +39,16 @@ Open your existing **Dead Silent** shortcut while online and choose **Install an
   <img src="images/needle.png" width="49%" alt="Red thread passing through the eye of a surgeon’s needle in the infirmary">
 </p>
 
+## The Reach and the Linen House
+
+The ferry has one good line. In the wreckage ahead, a man is calling for help. Edith wants you to throw it to an iron chest.
+
+In **0.4.3**, steer the ferry through the storm as Matthias. What you bring ashore changes how you get inside Saint Anne’s. Read the keeper’s book, signal the ships and follow Edith’s voice below the beacon. At dawn, someone will have to answer for what happened there.
+
+This chapter also brings new voice performances, revised faces and hand movements, and changes to the rain, waves and reflections. The [playing guide](PLAY.md#the-reach-and-the-linen-house) has steering controls and optional hints.
+
 <details>
-<summary>What changed in 0.4.1</summary>
+<summary>Earlier changes in 0.4.1</summary>
 
 - Spend Michaelmas morning at the workbench with Kit. Mend her cuff, pass her the cup and answer a knock at the door.
 - Follow the investigation through the infirmary and the castle, then take the postern road to the Lower Parish. Your choices carry through to the ferry.
