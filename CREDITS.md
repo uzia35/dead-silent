@@ -4,9 +4,11 @@ A single-player horror story set in Saltmere at Michaelmas, 1386. Rook, Kit, Nel
 
 ## Production
 
-Built in Unreal Engine 5.9. The architecture, household scenes, characters, combat equipment and animations were designed for this project using Blender, Blender MCP, Python and C++. The eight fictional voices were designed locally with [Qwen3-TTS VoiceDesign and Base](https://github.com/QwenLM/Qwen3-TTS). [VoxCPM2](https://github.com/OpenBMB/VoxCPM) synthesized the performances from those original voice recordings and individual acting directions. The recorded lines play offline. Original music, effects and voices were mixed with the field recordings credited below. Resonance Audio spatializes the world and voices in Unreal. Additional steel recordings by [StarNinjas, 20 Sword Sound Effects](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) under CC0.
+Built in Unreal Engine 5.9. The architecture, household scenes, characters, combat equipment and animations were designed for this project using Blender, Blender MCP, Python and C++. Google Gemini wrote the expanded manuscript and revised the dialogue for this edition. Eight fictional voices were designed locally with [Qwen3-TTS VoiceDesign and Base](https://github.com/QwenLM/Qwen3-TTS). [VoxCPM2](https://github.com/OpenBMB/VoxCPM) generated the voices of Nell, Agnes and Bess and synthesized the performances for all eleven characters from local voice references and individual acting directions. The recorded lines play offline. Original music, effects and voices were mixed with the field recordings credited below. Resonance Audio spatializes the world and voices in Unreal. Additional steel recordings by [StarNinjas, 20 Sword Sound Effects](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) under CC0.
 
 ## Art and type
+
+- Epic’s MetaHuman Animator and Markerless Motion Capture supplied movement for the cast. The team adapted gestures from [a seated performance](https://mixkit.co/free-stock-video/heartbroken-crying-woman-slowly-sits-on-the-floor-8743/) and [a speaking performance](https://mixkit.co/free-stock-video/man-talking-head-on-on-a-chroma-background-28287/) under the [Mixkit Stock Video Free License](https://mixkit.co/license/). Only the adapted motion curves are part of the game.
 
 - Epic Games’ [MetaHuman Animator](https://dev.epicgames.com/documentation/metahuman/audio-driven-animation?lang=en-US) generated facial performance curves from the dialogue. The Saltmere cast uses standing, emotional, walking and running performances retargeted from MetaHuman Creator Core Data. The game fits the shoulders, arms and fingers to each costume and keeps hands and feet in contact with the scenery and props.
 
@@ -191,7 +193,6 @@ The three loaves use photogrammetry by ambientCG, released under [CC0 1.0](https
 - [Large Splash](https://freesound.org/people/roboroo/sounds/436792/) by roboroo under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - [Waterfall sound.](https://freesound.org/people/Tom_Kaszuba/sounds/660255/) by Tom_Kaszuba under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - [Wooden Gear inside of old Watermill](https://freesound.org/people/tombinambur/sounds/347628/) by tombinambur under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
-
 
 ## Real thunder at Saltmere
 

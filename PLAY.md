@@ -1,16 +1,18 @@
 # Dead Silent | The Seventh Door
 
-Saltmere, on the English coast. Michaelmas, 1386.
+Saltmere, Suffolk. September 1386.
 
 You’re Rook, a joiner. Your daughter Kit is your apprentice. She’s been looking after Nell, the neighbour who sat up with your wife while she was dying.
 
-This morning the watch pulled three people out of the harbour. One swore she could see her dead sons in a boat. By nightfall you’ll have orders to nail seven doors shut. Nell’s is the last.
+The Linnet’s crew died of fever. The abbey sent six of their sheets to Nell to wash.
 
 ## Play on Windows
 
-Run [DeadSilent-Setup.exe](https://github.com/uzia35/dead-silent/releases/latest/download/DeadSilent-Setup.exe) once. Open **Dead Silent** from the Start menu or desktop. Allow a moment for the cast, dialogue and environments to load before the title menu appears. Choose **New story** and **Begin in the workshop**. Choose *Pilgrim* for a gentler first run, *Warden* for the standard challenge or *Martyr* for a harder fight.
+Run [DeadSilent-Setup.exe](https://github.com/uzia35/dead-silent/releases/latest/download/DeadSilent-Setup.exe) once. Open **Dead Silent** from the Start menu or desktop. Allow a moment for the cast, dialogue and environments to load before the title menu appears. Choose **New story**, then set the difficulty. Choose *Pilgrim* for a gentler first run, *Warden* for the standard challenge or *Martyr* for a harder fight. Select **Begin on the shore** when you’re ready. **New story** replaces your current checkpoint. Choose **Continue** to keep it.
 
-You start empty-handed at the workbench. Look around with the mouse. When a prompt appears, press **E** to finish the stitch, pass Kit the cup or answer the door. Listen to the rhythm she taps out. The game saves again when you leave the workshop.
+You start empty-handed on the shore. Look around with the mouse. Press **E** when prompted to inspect the tally and touch the hem.
+
+Follow Kit through the next ten days. Press **E** to trim the little oar and later to drive in the nail. When you hear someone outside at night, bolt the shutter, then free Kit’s sleeve. In the workshop the next morning, listen to the rhythm she taps out. The game saves again when you leave the workshop.
 
 That evening, press **E** to drive the nail into Nell’s door. Listen through the shutter. At the well, go round to the crank on the west side. After you hear Kit, turn toward the chopping block and pull your axe free.
 

@@ -9,19 +9,21 @@
 
 ![Saltmere harbour by moonlight](images/landing.png)
 
-This morning you stitched your sleeve to your daughter’s by mistake. You told Kit it would keep your apprentice from running off.
+The abbey has sent your neighbour Nell six sheets to wash.
 
-“You could try paying her.”
+> “The Linnet’s crew died of the fever, Nell. You shouldn’t touch their things.”
+>
+> “If I don’t put cash on the table by Friday, I’m out on the beach.”
 
-Tonight you’re on the doorstep of the last house the abbey has ordered you to seal. You drive the nail home. From the other side of the door, a voice says, “Dad?”
+Ten days later, the abbey orders you to nail seven doors shut. At the last one, you hear your daughter on the other side.
 
 ## Play on Windows
 
 1. Download **[DeadSilent-Setup.exe](https://github.com/uzia35/dead-silent/releases/latest/download/DeadSilent-Setup.exe)**. You only need that file. Anyone can play without a GitHub account.
 2. Run setup while online. It downloads and verifies the game. If the connection drops, run setup again to resume.
-3. Open **Dead Silent** from the desktop or Start menu. Choose **Continue** if you already have a save. For a first playthrough, choose **New story → Begin in the workshop**. Try **Pilgrim** for a gentler first run.
+3. Open **Dead Silent** from the desktop or Start menu. Choose **Continue** if you already have a save. For a first playthrough, choose **New story → Begin on the shore**. Try **Pilgrim** for a gentler first run.
 
-Use 64-bit Windows 10 (build 19041 or newer) or Windows 11, a DirectX 12 graphics card supporting Shader Model 6, a keyboard and a mouse. Allow about **8 GB of free space** during installation. The first download totals about **2.92 GB**.
+Use 64-bit Windows 10 (build 19041 or newer) or Windows 11, a DirectX 12 graphics card supporting Shader Model 6, a keyboard and a mouse. Allow about **8 GB of free space** during installation. The first download totals about **3.54 GB**.
 
 Windows may show **Unknown publisher** because this independent playtest has no Windows code-signing certificate. Use the link on this page. You can check the installer’s SHA-256 checksum in the [latest release](https://github.com/uzia35/dead-silent/releases/latest).
 
@@ -32,20 +34,28 @@ Open your existing **Dead Silent** shortcut while online and choose **Install an
 If an older launcher skips the update prompt, close the game and run the [latest installer](https://github.com/uzia35/dead-silent/releases/latest/download/DeadSilent-Setup.exe) once. Keep your existing installation so setup can reuse game files and preserve your checkpoint.
 
 - **Continue** keeps your checkpoint. If you finished at the castle, take the postern road down to the sea. If you reached the old ending at the ferry, return to the landing to take the tiller.
-- **New story** begins at the workbench with Kit. Starting over replaces your current checkpoint.
+- **New story** begins ten days earlier, on the shore with Nell and Agnes. Starting over replaces your current checkpoint.
 
 <p align="center">
   <img src="images/workshop.png" width="49%" alt="Kit in the joiner’s workshop on Michaelmas morning">
   <img src="images/needle.png" width="49%" alt="Red thread passing through the eye of a surgeon’s needle in the infirmary">
 </p>
 
+## Ten days in Saltmere
+
+**Version 0.4.4** starts at the washing line. Inspect the tally, then follow Rook and Kit through the days before the first door is sealed. You’ll carve an oar together, drive a nail and help Kit when her sleeve catches in the shutter.
+
+The cast has new dialogue, voices and matching subtitles. Nell has a new performance, and the hand movements in the workshop and at the shutter have been revised. Matthias steps aside after handing you the crossbow.
+
+Choose **New story** to play the opening. Choose **Continue** to keep going from your last checkpoint.
+
 ## The Reach and the Linen House
 
 The ferry has one good line. In the wreckage ahead, a man is calling for help. Edith wants you to throw it to an iron chest.
 
-In **0.4.3**, steer the ferry through the storm as Matthias. What you bring ashore changes how you get inside Saint Anne’s. Read the keeper’s book, signal the ships and follow Edith’s voice below the beacon. At dawn, someone will have to answer for what happened there.
+Steer the ferry through the storm as Matthias. What you bring ashore changes how you get inside Saint Anne’s. Read the keeper’s book, signal the ships and follow Edith’s voice below the beacon. At dawn, someone will have to answer for what happened there.
 
-This chapter also brings new voice performances, revised faces and hand movements, and changes to the rain, waves and reflections. The [playing guide](PLAY.md#the-reach-and-the-linen-house) has steering controls and optional hints.
+The [playing guide](PLAY.md#the-reach-and-the-linen-house) has steering controls and optional hints.
 
 <details>
 <summary>Earlier changes in 0.4.1</summary>
