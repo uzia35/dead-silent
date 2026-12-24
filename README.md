@@ -23,7 +23,7 @@ Ten days later, the abbey orders you to nail seven doors shut. At the last one, 
 2. Run setup while online. It downloads and verifies the game. If the connection drops, run setup again to resume.
 3. Open **Dead Silent** from the desktop or Start menu. Choose **Continue** if you already have a save. For a first playthrough, choose **New story → Begin on the shore**. Try **Pilgrim** for a gentler first run.
 
-Use 64-bit Windows 10 (build 19041 or newer) or Windows 11, a DirectX 12 graphics card supporting Shader Model 6, a keyboard and a mouse. Allow about **8 GB of free space** during installation. The first download totals about **3.54 GB**.
+Use 64-bit Windows 10 (build 19041 or newer) or Windows 11, a DirectX 12 graphics card supporting Shader Model 6, a keyboard and a mouse. Allow about **8 GB of free space** during installation. The first download totals about **3.68 GB**.
 
 Windows may show **Unknown publisher** because this independent playtest has no Windows code-signing certificate. Use the link on this page. You can check the installer’s SHA-256 checksum in the [latest release](https://github.com/uzia35/dead-silent/releases/latest).
 
@@ -41,11 +41,17 @@ If an older launcher skips the update prompt, close the game and run the [latest
   <img src="images/needle.png" width="49%" alt="Red thread passing through the eye of a surgeon’s needle in the infirmary">
 </p>
 
+## The Low Light
+
+At dusk, the patients at Saint Anne’s have one piece of bread left to share. Out in the rain, the boat carrying their flour is turning toward the rocks.
+
+**Version 0.5.0** continues Matthias’s story after the inquest. Join Tamsin on the waterfront. What you pulled from the wreck and what you told the inquest change what’s waiting for you in the yard.
+
+Choose **Continue to The Low Light** at the end of the inquest. If you’re returning to a save, choose **Continue** on the title screen. [New weapons, moonwater and optional hints](PLAY.md#the-low-light) are in the playing guide.
+
 ## Ten days in Saltmere
 
-**Version 0.4.4** starts at the washing line. Inspect the tally, then follow Rook and Kit through the days before the first door is sealed. You’ll carve an oar together, drive a nail and help Kit when her sleeve catches in the shutter.
-
-The cast has new dialogue, voices and matching subtitles. Nell has a new performance, and the hand movements in the workshop and at the shutter have been revised. Matthias steps aside after handing you the crossbow.
+The story starts at the washing line. Inspect the tally, then follow Rook and Kit through the days before the first door is sealed. You’ll carve an oar together, drive a nail and help Kit when her sleeve catches in the shutter.
 
 Choose **New story** to play the opening. Choose **Continue** to keep going from your last checkpoint.
 
